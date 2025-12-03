@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "541542345516",
+    "project_id": "project3festival-47e14",
+    "storage_bucket": "project3festival-47e14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541542345516:android:3808154b1a92828d385a89",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASl3Ir0wx0jnZvXcRspWg6mNmZeCCg-_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
